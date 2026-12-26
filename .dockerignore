@@ -1,0 +1,16 @@
+**
+!requirements.txt
+!app
+!app/**
+!tests
+!tests/**
+!ui
+!ui/dist
+!ui/dist/**
+**/__pycache__/
+**/*.pyc
+
+ui/node_modules
+ui/src
+.git
+**/node_modules/**
